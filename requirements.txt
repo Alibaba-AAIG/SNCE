@@ -1,0 +1,6 @@
+diffusers
+pandas
+transformers
+opencv-python
+oss2
+cachetools

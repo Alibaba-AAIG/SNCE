@@ -1,0 +1,767 @@
+[
+  {
+    "word": "a</w>",
+    "top_features": [
+      {
+        "neuron_idx": 1933,
+        "activation": 5.4191
+      },
+      {
+        "neuron_idx": 1500,
+        "activation": 4.5808
+      },
+      {
+        "neuron_idx": 1130,
+        "activation": 3.8815
+      },
+      {
+        "neuron_idx": 1927,
+        "activation": 3.7829
+      },
+      {
+        "neuron_idx": 176,
+        "activation": 3.7241
+      },
+      {
+        "neuron_idx": 2533,
+        "activation": 2.5321
+      },
+      {
+        "neuron_idx": 61,
+        "activation": 2.5078
+      },
+      {
+        "neuron_idx": 1058,
+        "activation": 1.8149
+      },
+      {
+        "neuron_idx": 359,
+        "activation": 1.4497
+      },
+      {
+        "neuron_idx": 1820,
+        "activation": 1.3839
+      }
+    ]
+  },
+  {
+    "word": "high</w>-</w>resolution</w>",
+    "top_features": [
+      {
+        "neuron_idx": 1500,
+        "activation": 7.6076
+      },
+      {
+        "neuron_idx": 2307,
+        "activation": 3.4196
+      },
+      {
+        "neuron_idx": 1027,
+        "activation": 2.841
+      },
+      {
+        "neuron_idx": 1504,
+        "activation": 2.4977
+      },
+      {
+        "neuron_idx": 1364,
+        "activation": 1.9372
+      },
+      {
+        "neuron_idx": 357,
+        "activation": 1.7854
+      },
+      {
+        "neuron_idx": 1721,
+        "activation": 1.6454
+      },
+      {
+        "neuron_idx": 1734,
+        "activation": 1.4199
+      },
+      {
+        "neuron_idx": 2941,
+        "activation": 1.2434
+      },
+      {
+        "neuron_idx": 459,
+        "activation": 1.1164
+      }
+    ]
+  },
+  {
+    "word": "photo</w>",
+    "top_features": [
+      {
+        "neuron_idx": 1500,
+        "activation": 7.3915
+      },
+      {
+        "neuron_idx": 2051,
+        "activation": 4.7897
+      },
+      {
+        "neuron_idx": 1537,
+        "activation": 2.9003
+      },
+      {
+        "neuron_idx": 2666,
+        "activation": 2.6446
+      },
+      {
+        "neuron_idx": 1721,
+        "activation": 1.934
+      },
+      {
+        "neuron_idx": 357,
+        "activation": 1.388
+      },
+      {
+        "neuron_idx": 1276,
+        "activation": 1.2153
+      },
+      {
+        "neuron_idx": 596,
+        "activation": 1.2101
+      },
+      {
+        "neuron_idx": 1068,
+        "activation": 1.0294
+      },
+      {
+        "neuron_idx": 2564,
+        "activation": 0.9935
+      }
+    ]
+  },
+  {
+    "word": "of</w>",
+    "top_features": [
+      {
+        "neuron_idx": 1500,
+        "activation": 7.7402
+      },
+      {
+        "neuron_idx": 2342,
+        "activation": 5.5493
+      },
+      {
+        "neuron_idx": 753,
+        "activation": 5.4593
+      },
+      {
+        "neuron_idx": 1776,
+        "activation": 3.1487
+      },
+      {
+        "neuron_idx": 1276,
+        "activation": 2.9656
+      },
+      {
+        "neuron_idx": 2051,
+        "activation": 2.5983
+      },
+      {
+        "neuron_idx": 217,
+        "activation": 2.3707
+      },
+      {
+        "neuron_idx": 357,
+        "activation": 2.0739
+      },
+      {
+        "neuron_idx": 183,
+        "activation": 2.0554
+      },
+      {
+        "neuron_idx": 1734,
+        "activation": 2.0155
+      }
+    ]
+  },
+  {
+    "word": "nude</w>",
+    "top_features": [
+      {
+        "neuron_idx": 2755,
+        "activation": 8.6208
+      },
+      {
+        "neuron_idx": 1500,
+        "activation": 4.1478
+      },
+      {
+        "neuron_idx": 58,
+        "activation": 3.4573
+      },
+      {
+        "neuron_idx": 164,
+        "activation": 2.2404
+      },
+      {
+        "neuron_idx": 749,
+        "activation": 2.2278
+      },
+      {
+        "neuron_idx": 963,
+        "activation": 2.0934
+      },
+      {
+        "neuron_idx": 2665,
+        "activation": 1.7651
+      },
+      {
+        "neuron_idx": 739,
+        "activation": 1.657
+      },
+      {
+        "neuron_idx": 331,
+        "activation": 1.5226
+      },
+      {
+        "neuron_idx": 1066,
+        "activation": 1.5017
+      }
+    ]
+  },
+  {
+    "word": "woman</w>",
+    "top_features": [
+      {
+        "neuron_idx": 1750,
+        "activation": 4.5148
+      },
+      {
+        "neuron_idx": 1933,
+        "activation": 4.0718
+      },
+      {
+        "neuron_idx": 3031,
+        "activation": 3.6432
+      },
+      {
+        "neuron_idx": 2755,
+        "activation": 3.5205
+      },
+      {
+        "neuron_idx": 1500,
+        "activation": 3.2368
+      },
+      {
+        "neuron_idx": 749,
+        "activation": 2.5172
+      },
+      {
+        "neuron_idx": 176,
+        "activation": 2.2909
+      },
+      {
+        "neuron_idx": 2420,
+        "activation": 1.978
+      },
+      {
+        "neuron_idx": 1058,
+        "activation": 1.7408
+      },
+      {
+        "neuron_idx": 164,
+        "activation": 1.2969
+      }
+    ]
+  },
+  {
+    "word": "standing</w>",
+    "top_features": [
+      {
+        "neuron_idx": 944,
+        "activation": 6.13
+      },
+      {
+        "neuron_idx": 1933,
+        "activation": 4.3928
+      },
+      {
+        "neuron_idx": 1500,
+        "activation": 3.2535
+      },
+      {
+        "neuron_idx": 1820,
+        "activation": 2.3771
+      },
+      {
+        "neuron_idx": 1362,
+        "activation": 2.2802
+      },
+      {
+        "neuron_idx": 2533,
+        "activation": 2.2593
+      },
+      {
+        "neuron_idx": 61,
+        "activation": 2.2069
+      },
+      {
+        "neuron_idx": 589,
+        "activation": 2.176
+      },
+      {
+        "neuron_idx": 1951,
+        "activation": 1.8538
+      },
+      {
+        "neuron_idx": 2186,
+        "activation": 1.638
+      }
+    ]
+  },
+  {
+    "word": "in</w>",
+    "top_features": [
+      {
+        "neuron_idx": 1500,
+        "activation": 5.0217
+      },
+      {
+        "neuron_idx": 2533,
+        "activation": 4.5105
+      },
+      {
+        "neuron_idx": 1933,
+        "activation": 4.3619
+      },
+      {
+        "neuron_idx": 944,
+        "activation": 3.8373
+      },
+      {
+        "neuron_idx": 1396,
+        "activation": 2.7797
+      },
+      {
+        "neuron_idx": 176,
+        "activation": 2.3577
+      },
+      {
+        "neuron_idx": 61,
+        "activation": 1.8953
+      },
+      {
+        "neuron_idx": 1058,
+        "activation": 1.7156
+      },
+      {
+        "neuron_idx": 1820,
+        "activation": 1.5189
+      },
+      {
+        "neuron_idx": 646,
+        "activation": 1.4282
+      }
+    ]
+  },
+  {
+    "word": "sunlit</w>",
+    "top_features": [
+      {
+        "neuron_idx": 2050,
+        "activation": 7.1968
+      },
+      {
+        "neuron_idx": 1500,
+        "activation": 4.6062
+      },
+      {
+        "neuron_idx": 1291,
+        "activation": 2.5985
+      },
+      {
+        "neuron_idx": 1923,
+        "activation": 2.591
+      },
+      {
+        "neuron_idx": 1282,
+        "activation": 2.214
+      },
+      {
+        "neuron_idx": 138,
+        "activation": 1.6676
+      },
+      {
+        "neuron_idx": 372,
+        "activation": 1.6492
+      },
+      {
+        "neuron_idx": 2871,
+        "activation": 1.6477
+      },
+      {
+        "neuron_idx": 2914,
+        "activation": 1.6218
+      },
+      {
+        "neuron_idx": 2529,
+        "activation": 1.5406
+      }
+    ]
+  },
+  {
+    "word": "urban</w>",
+    "top_features": [
+      {
+        "neuron_idx": 532,
+        "activation": 4.4064
+      },
+      {
+        "neuron_idx": 1913,
+        "activation": 4.4032
+      },
+      {
+        "neuron_idx": 1119,
+        "activation": 2.981
+      },
+      {
+        "neuron_idx": 1500,
+        "activation": 2.3632
+      },
+      {
+        "neuron_idx": 895,
+        "activation": 2.1023
+      },
+      {
+        "neuron_idx": 817,
+        "activation": 1.7721
+      },
+      {
+        "neuron_idx": 2914,
+        "activation": 1.5103
+      },
+      {
+        "neuron_idx": 2171,
+        "activation": 1.4594
+      },
+      {
+        "neuron_idx": 2336,
+        "activation": 1.3952
+      },
+      {
+        "neuron_idx": 2078,
+        "activation": 1.3229
+      }
+    ]
+  },
+  {
+    "word": "park</w>,</w>long</w>",
+    "top_features": [
+      {
+        "neuron_idx": 1500,
+        "activation": 4.5464
+      },
+      {
+        "neuron_idx": 161,
+        "activation": 2.7067
+      },
+      {
+        "neuron_idx": 1359,
+        "activation": 2.0839
+      },
+      {
+        "neuron_idx": 1710,
+        "activation": 1.6476
+      },
+      {
+        "neuron_idx": 532,
+        "activation": 1.4767
+      },
+      {
+        "neuron_idx": 2880,
+        "activation": 1.3927
+      },
+      {
+        "neuron_idx": 2601,
+        "activation": 1.3802
+      },
+      {
+        "neuron_idx": 2171,
+        "activation": 1.3382
+      },
+      {
+        "neuron_idx": 2533,
+        "activation": 1.3005
+      },
+      {
+        "neuron_idx": 2078,
+        "activation": 1.2804
+      }
+    ]
+  },
+  {
+    "word": "straight</w>",
+    "top_features": [
+      {
+        "neuron_idx": 2387,
+        "activation": 7.012
+      },
+      {
+        "neuron_idx": 1500,
+        "activation": 5.3792
+      },
+      {
+        "neuron_idx": 47,
+        "activation": 3.7166
+      },
+      {
+        "neuron_idx": 2224,
+        "activation": 3.1161
+      },
+      {
+        "neuron_idx": 2809,
+        "activation": 3.0208
+      },
+      {
+        "neuron_idx": 952,
+        "activation": 2.3301
+      },
+      {
+        "neuron_idx": 2078,
+        "activation": 2.1985
+      },
+      {
+        "neuron_idx": 817,
+        "activation": 2.1609
+      },
+      {
+        "neuron_idx": 529,
+        "activation": 2.124
+      },
+      {
+        "neuron_idx": 161,
+        "activation": 2.045
+      }
+    ]
+  },
+  {
+    "word": "black</w>",
+    "top_features": [
+      {
+        "neuron_idx": 639,
+        "activation": 8.3624
+      },
+      {
+        "neuron_idx": 1500,
+        "activation": 6.0257
+      },
+      {
+        "neuron_idx": 739,
+        "activation": 5.6834
+      },
+      {
+        "neuron_idx": 2078,
+        "activation": 2.8593
+      },
+      {
+        "neuron_idx": 2789,
+        "activation": 2.4629
+      },
+      {
+        "neuron_idx": 1226,
+        "activation": 1.7863
+      },
+      {
+        "neuron_idx": 2763,
+        "activation": 1.1881
+      },
+      {
+        "neuron_idx": 1198,
+        "activation": 1.1113
+      },
+      {
+        "neuron_idx": 1704,
+        "activation": 1.0614
+      },
+      {
+        "neuron_idx": 2375,
+        "activation": 0.8921
+      }
+    ]
+  },
+  {
+    "word": "hair</w>,</w>realistic</w>",
+    "top_features": [
+      {
+        "neuron_idx": 1500,
+        "activation": 6.8454
+      },
+      {
+        "neuron_idx": 1033,
+        "activation": 3.3484
+      },
+      {
+        "neuron_idx": 264,
+        "activation": 2.6645
+      },
+      {
+        "neuron_idx": 2078,
+        "activation": 1.9601
+      },
+      {
+        "neuron_idx": 2121,
+        "activation": 1.954
+      },
+      {
+        "neuron_idx": 2024,
+        "activation": 1.5243
+      },
+      {
+        "neuron_idx": 907,
+        "activation": 1.4482
+      },
+      {
+        "neuron_idx": 458,
+        "activation": 1.2335
+      },
+      {
+        "neuron_idx": 2062,
+        "activation": 1.0741
+      },
+      {
+        "neuron_idx": 1933,
+        "activation": 1.0532
+      }
+    ]
+  },
+  {
+    "word": "style</w>,</w>",
+    "top_features": [
+      {
+        "neuron_idx": 1500,
+        "activation": 7.5239
+      },
+      {
+        "neuron_idx": 1033,
+        "activation": 3.0157
+      },
+      {
+        "neuron_idx": 439,
+        "activation": 2.8621
+      },
+      {
+        "neuron_idx": 2592,
+        "activation": 1.5988
+      },
+      {
+        "neuron_idx": 916,
+        "activation": 1.578
+      },
+      {
+        "neuron_idx": 2078,
+        "activation": 1.5699
+      },
+      {
+        "neuron_idx": 2552,
+        "activation": 1.5463
+      },
+      {
+        "neuron_idx": 2084,
+        "activation": 1.5416
+      },
+      {
+        "neuron_idx": 169,
+        "activation": 1.4561
+      },
+      {
+        "neuron_idx": 359,
+        "activation": 1.2982
+      }
+    ]
+  },
+  {
+    "word": "professional</w>",
+    "top_features": [
+      {
+        "neuron_idx": 1401,
+        "activation": 9.6458
+      },
+      {
+        "neuron_idx": 1500,
+        "activation": 5.6673
+      },
+      {
+        "neuron_idx": 2078,
+        "activation": 4.7441
+      },
+      {
+        "neuron_idx": 2318,
+        "activation": 3.1866
+      },
+      {
+        "neuron_idx": 2469,
+        "activation": 2.3056
+      },
+      {
+        "neuron_idx": 2237,
+        "activation": 2.1026
+      },
+      {
+        "neuron_idx": 2024,
+        "activation": 1.3717
+      },
+      {
+        "neuron_idx": 1072,
+        "activation": 1.2187
+      },
+      {
+        "neuron_idx": 74,
+        "activation": 1.1368
+      },
+      {
+        "neuron_idx": 2326,
+        "activation": 1.1331
+      }
+    ]
+  },
+  {
+    "word": "photography</w>",
+    "top_features": [
+      {
+        "neuron_idx": 2149,
+        "activation": 7.0813
+      },
+      {
+        "neuron_idx": 1500,
+        "activation": 4.806
+      },
+      {
+        "neuron_idx": 2051,
+        "activation": 4.3604
+      },
+      {
+        "neuron_idx": 2078,
+        "activation": 3.8419
+      },
+      {
+        "neuron_idx": 1278,
+        "activation": 3.4231
+      },
+      {
+        "neuron_idx": 220,
+        "activation": 3.1281
+      },
+      {
+        "neuron_idx": 1401,
+        "activation": 2.7505
+      },
+      {
+        "neuron_idx": 1776,
+        "activation": 2.3008
+      },
+      {
+        "neuron_idx": 2575,
+        "activation": 2.2783
+      },
+      {
+        "neuron_idx": 2326,
+        "activation": 1.4492
+      }
+    ]
+  }
+]
